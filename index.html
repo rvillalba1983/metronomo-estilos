@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Metrónomo de estilos</title>
+<meta name="description" content="Metrónomo online con los 20 estilos más escuchados: pop, rock, hip hop, trap, reguetón, house, R&amp;B, country, afrobeats, K-pop, funk, disco, reggae, metal, punk, drum and bass, jazz, blues, soul y gospel. Batería, caja de ritmos y percusión, velocidad en bpm y secuencias por minutos.">
+<meta name="theme-color" content="#0B0B10">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/iconos/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estilos">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="img/iconos/icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+<script charset="utf-8" src="js/config.js?v=2"></script>
+<script charset="utf-8" src="/musica-comun/v1/base/i18n.js"></script>
+<link rel="stylesheet" href="css/estilo.css?v=2">
+<link rel="stylesheet" href="/musica-comun/v1/metronomo/secuencia.css">
+</head>
+<body>
+<header class="hero">
+  <div class="estrellas" aria-hidden="true"></div>
+  <div class="luna" aria-hidden="true"></div>
+  <div class="wrap hero-texto">
+    <p class="kicker">Los 20 estilos más escuchados</p>
+    <h1>Metrónomo de <em>estilos</em></h1>
+    <p class="lema">Batería, caja de ritmos y percusión con el groove de cada estilo, <em>del pop y el reguetón al jazz y el metal</em>.</p>
+  </div>
+  <img class="paisaje" src="img/club.svg?v=2" alt="" width="1200" height="240">
+  <div class="palos-zona">
+    <div class="wrap"><nav class="palos" id="palos" aria-label="Estilos"></nav></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="tablao" id="compas" aria-label="Compás">
+    <div class="destello" aria-hidden="true"></div>
+    <div class="destello-num" aria-hidden="true"></div>
+    <div class="sellos">
+      <div class="sello sello-palo" id="selloPalo"><span>Estilo</span><b id="selloPaloNombre"></b><span id="selloPaloCompas"></span></div>
+      <button type="button" class="sello sello-jaleos" id="selloJaleos" aria-haspopup="dialog" hidden><span class="sello-arriba">Jaleos</span><b id="selloTexto">¡Olé!</b><span class="sello-abajo">activos</span></button>
+    </div>
+    <div class="vista-sel" id="vistaSel" role="group" aria-label="Vista del compás">
+      <button type="button" data-vista="fila"><i class="ico-fila" aria-hidden="true"></i><span>En fila</span></button>
+      <button type="button" data-vista="circulo"><i class="ico-circulo" aria-hidden="true"></i><span>En círculo</span></button>
+    </div>
+    <div class="compas">
+      <div class="pulsos" id="pulsos"></div>
+      <div class="contador"><span>Compás</span> <b id="nCompas">0</b></div>
+    </div>
+    <div id="circulo"></div>
+    <div class="rejilla" id="rejilla"></div>
+    <div class="ajuste-sonido" id="ajusteSonido" role="dialog" aria-label="Ajuste del sonido" hidden></div>
+    <p class="nota nota-palo" id="notaPalo" hidden></p>
+    <p class="nota leyenda-pulsos">Cada número se enciende como suena: <b class="ley-f">rojo</b> golpe fuerte, <b class="ley-m">ocre</b> normal, <b class="ley-s">pálido</b> suave y sin luz si ese tiempo va en silencio. El borde azul y el subrayado marcan los acentos del compás.</p>
+
+    <div class="mando">
+      <button class="play" id="play" aria-label="Empezar" title="Empezar / parar (barra espaciadora)">
+        <svg viewBox="0 0 24 24" class="i-play"><path d="M8 5v14l11-7z"/></svg>
+        <svg viewBox="0 0 24 24" class="i-stop"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
+      </button>
+      <div class="tempo">
+        <div class="bpm"><output id="bpmVal">100</output><span>bpm · <b id="bpmFigura">negra</b></span></div>
+        <div class="escala-bpm">
+          <div class="marcas-bpm" id="marcasBpm" aria-label="Velocidades recomendadas"></div>
+          <input type="range" id="bpm" min="40" max="400" value="100" aria-label="Velocidad">
+        </div>
+        <div class="ajustes">
+          <button data-d="-5">−5</button><button data-d="-1">−1</button>
+          <button data-d="1">+1</button><button data-d="5">+5</button>
+          <button id="tap" class="tap" title="Pulsa al ritmo (3 veces o más) para fijar la velocidad. También con la tecla T" aria-describedby="tapAyuda"><b>Tap</b><small>toca al ritmo</small></button>
+        </div>
+        <p class="tap-ayuda" id="tapAyuda"><b>Tap:</b> toca el botón al ritmo que quieras, 3 veces o más, y la velocidad se ajusta sola a tus toques. También vale la tecla <kbd>T</kbd>.</p>
+        <div class="opciones-visual">
+          <button type="button" class="conmutar" id="destello" aria-pressed="false" title="En cada acento se ilumina el fondo y sale grande su número">✦ Modo visual</button>
+          <button type="button" class="conmutar" id="mudo" aria-pressed="false" title="Quita el sonido: solo se ve" hidden>🔇 Sin sonido</button>
+          <button type="button" class="conmutar" id="contarVoz" aria-pressed="false" title="Una voz dice los números del compás al ritmo, más fuerte en los acentos">🗣 Contar en voz alta</button>
+          <span class="visual-ayuda">En cada acento se ilumina el fondo y sale grande su número.</span>
+        </div>
+        <div class="opciones-extra">
+          <div class="cuenta-entrada" title="Antes del primer compás suenan unos golpes para que sepas cuándo entra el 1">
+            <span id="cuentaEtq">Cuenta de entrada</span>
+            <div class="segmentado" id="cuentaEntrada" role="radiogroup" aria-labelledby="cuentaEtq">
+              <button type="button" role="radio" data-v="0" aria-checked="true">Sin cuenta</button>
+              <button type="button" role="radio" data-v="mitad" aria-checked="false">½ compás</button>
+              <button type="button" role="radio" data-v="1" aria-checked="false">1 compás</button>
+            </div>
+          </div>
+          <label title="Con auriculares Bluetooth el sonido llega tarde y la luz se adelanta: súbelo hasta que coincidan">Retraso de la luz
+            <input type="range" id="retrasoLuz" min="0" max="600" step="10" value="0" aria-describedby="retrasoAyuda">
+            <output id="retrasoVal">0 ms</output>
+            <button type="button" class="conmutar calibrar" id="calibrar" title="Suenan unos golpes: tócalos y se ajusta solo">Ajustar con toques</button>
+          </label>
+          <p class="visual-ayuda" id="retrasoAyuda">En el móvil o con auriculares Bluetooth el sonido puede salir tarde y la luz se adelanta. Pulsa «Ajustar con toques», toca cada golpe que oigas y se ajusta solo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="panelMarcajes" aria-labelledby="tMarcajes">
+    <h2 id="tMarcajes">Marcajes</h2>
+    <p class="bloque-sub">Elige cómo se marca el compás: para estudiar, para acompañar tu voz o como si tocara una banda.</p>
+    <div class="filtro-uso" id="filtroUso" role="group" aria-label="Filtrar marcajes"></div>
+    <div class="marcajes" id="marcajes"></div>
+    <details class="editor-marcajes" id="editorMarcajes"></details>
+  </section>
+
+  <section class="bloque" id="panelSecuencia" aria-label="Secuencia por minutos">
+    <section id="secuencia"></section>
+  </section>
+
+  <section class="bloque" id="panelSonidos" aria-labelledby="tSonidos">
+    <h2 id="tSonidos">Sonidos</h2>
+    <p class="bloque-sub">Graba o sube tus propios golpes: tu caja, tu bombo, tus palmas, tu shaker… Qué suena y a qué volumen se elige en el compás, tocando el nombre de cada fila.</p>
+    <section class="jaleos-propios" id="jaleosPropios"></section>
+  </section>
+</main>
+
+<a href="#compas" class="ir-compas" id="irCompas" aria-label="Ir al compás">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l4 17H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 16l4-9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  <span>Compás</span>
+</a>
+
+<footer>
+  <div class="wrap pie">
+    <p class="firma">Para bateristas, bandas, cantantes y productores · <a href="https://rvillalba1983.github.io/metronomo-flamenco/">Metrónomo flamenco</a> · <a href="https://rvillalba1983.github.io/metronomo-latino/">Metrónomo latino</a> · <a href="https://rvillalba1983.github.io/metronomo-cancion-autor/">Metrónomo de canción de autor</a></p>
+    <p>Espacio: empezar/parar · Flechas: ±1 golpe/min · T: tap · Hecho con Web Audio, sin anuncios.</p>
+  </div>
+  <div class="zocalo" aria-hidden="true"></div>
+</footer>
+
+<script charset="utf-8" src="js/sonidos.js?v=2"></script>
+<script charset="utf-8" src="js/sonidos-reales.js?v=2"></script>
+<script charset="utf-8" src="js/marcajes.js?v=2"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/marcajes-propios.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/motor.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/voz.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/circulo.js"></script>
+<script charset="utf-8" src="js/app.js?v=2"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/movil.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/base/calibrar.js"></script>
+<script charset="utf-8" src="js/plantillas.js?v=2"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/secuencia.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/nube.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/grabador.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/base/sesion.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/metronomo/editor-marcajes.js"></script>
+<script charset="utf-8" src="/musica-comun/v1/base/pwa.js"></script>
+</body>
+</html>
