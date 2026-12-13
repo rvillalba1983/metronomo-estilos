@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Pincéis oscilantes para baladas e cantores: quase um sussurro.",
 "Escuchar": "Ouvir",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Espaço: iniciar/parar · Setas: ± {0} batida/ min · T: tocar · Feito com áudio da Web, sem anúncios.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Espaço: iniciar/parar · Setas: ± {0} batida/ min · T: tocar",
 "Este marcaje es de estudio y no lleva jaleos": "Este é um padrão de prática e não tem jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Esse padrão tem jaleos e eles estão: vão entrar de vez em quando. Tap para ajustá-los",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Esse padrão tem jaleos, mas estão desligados. Tap para ativá-los",

@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "برس های چرخان برای تصنیف ها و خواننده ها: تقریباً یک زمزمه.",
 "Escuchar": "گوش کن",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "فاصله: شروع/توقف · فلش‌ها: ± {0} ضرب/ min · T: ضربه بزنید · ساخته شده با وب صوتی، بدون تبلیغات.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "فاصله: شروع/توقف · فلش‌ها: ± {0} ضرب/ min · T: ضربه بزنید",
 "Este marcaje es de estudio y no lleva jaleos": "این یک الگوی تمرینی است و جالئو ندارد",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "این الگو دارای jaleo است و آنها روشن هستند: آنها هرازگاهی وارد خواهند شد. برای تنظیم آنها Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "این الگو دارای jaleo است، اما آنها خاموش هستند. برای روشن کردن آنها Tap",

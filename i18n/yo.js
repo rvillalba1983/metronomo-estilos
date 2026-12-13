@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Awọn gbọnnu fifẹ fun awọn ballads ati awọn akọrin: fẹrẹẹ whisper kan.",
 "Escuchar": "Gbọ",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Ààyè: bẹ̀rẹ̀/dúró · Ọfà: ± {0} lu/ min · T: tẹ ni kia kia · Ti a ṣe pẹlu Audio Ayelujara, ko si ipolowo.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Ààyè: bẹ̀rẹ̀/dúró · Ọfà: ± {0} lu/ min · T: tẹ ni kia kia",
 "Este marcaje es de estudio y no lleva jaleos": "Eyi jẹ ilana adaṣe ati pe ko ni jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Àpẹẹrẹ yii ni jaleos ati pe wọn wa lori: wọn yoo wọle ni bayi ati lẹhinna. Tap lati ṣatunṣe wọn",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Ilana yii ni jaleos, ṣugbọn wọn wa ni pipa. Tap lati tan wọn",

@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "ಲಾವಣಿಗಳು ಮತ್ತು ಗಾಯಕರಿಗೆ ಸ್ವಿಂಗಿಂಗ್ ಬ್ರಷ್‌ಗಳು: ಬಹುತೇಕ ಪಿಸುಮಾತು.",
 "Escuchar": "ಕೇಳು",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "ಸ್ಥಳಾವಕಾಶ: ಪ್ರಾರಂಭ/ನಿಲುಗಡೆ · ಬಾಣಗಳು: ± {0} ಬೀಟ್/ min · T: ಟ್ಯಾಪ್ ಮಾಡಿ · ವೆಬ್ ಆಡಿಯೊದಿಂದ ಮಾಡಲ್ಪಟ್ಟಿದೆ, ಯಾವುದೇ ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "ಸ್ಥಳಾವಕಾಶ: ಪ್ರಾರಂಭ/ನಿಲುಗಡೆ · ಬಾಣಗಳು: ± {0} ಬೀಟ್/ min · T: ಟ್ಯಾಪ್ ಮಾಡಿ",
 "Este marcaje es de estudio y no lleva jaleos": "ಇದು ಅಭ್ಯಾಸದ ಮಾದರಿಯಾಗಿದೆ ಮತ್ತು ಯಾವುದೇ ಜಾಲಿಯೊಗಳನ್ನು ಹೊಂದಿಲ್ಲ",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ಈ ನಮೂನೆಯು ಜಾಲಿಯೊಗಳನ್ನು ಹೊಂದಿದೆ ಮತ್ತು ಅವುಗಳು ಆನ್ ಆಗಿವೆ: ಅವುಗಳು ಆಗೊಮ್ಮೆ ಈಗೊಮ್ಮೆ ಬರುತ್ತವೆ. ಅವುಗಳನ್ನು ಸರಿಹೊಂದಿಸಲು Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ಈ ಮಾದರಿಯು ಜಾಲಿಯೊಗಳನ್ನು ಹೊಂದಿದೆ, ಆದರೆ ಅವುಗಳು ಆಫ್ ಆಗಿವೆ. ಅವುಗಳನ್ನು ಆನ್ ಮಾಡಲು Tap",

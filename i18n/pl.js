@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Huśtające się pędzle dla ballad i śpiewaków: prawie szept.",
 "Escuchar": "Słuchać",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spacja: start/stop · Strzałki: ± {0} uderzeń/ min · T: dotknięcie · Wykonane za pomocą Web Audio, bez reklam.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spacja: start/stop · Strzałki: ± {0} uderzeń/ min · T: dotknięcie",
 "Este marcaje es de estudio y no lleva jaleos": "Jest to wzór ćwiczeniowy i nie zawiera jaleo",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Ten wzór ma jaleo i są one włączone: będą pojawiać się od czasu do czasu. Tap, aby je dostosować",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Ten wzór ma jaleo, ale są wyłączone. Tap, aby je włączyć",

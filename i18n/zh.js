@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "为民谣和歌手摇动画笔：几乎是耳语。",
 "Escuchar": "听",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "空格键：开始/停止 · 箭头：± {0}节拍/ min · T：点按 · 使用网络音频制作，无广告。",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "空格键：开始/停止 · 箭头：± {0}节拍/ min · T：点按",
 "Este marcaje es de estudio y no lleva jaleos": "这是一种练习模式，没有 jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "这种模式有 jaleos 并且它们正在运行：它们会时不时地出现。 Tap即可调整它们",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "这种模式有 jaleos，但它们已关闭。 Tap将其打开",

@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "బల్లాడ్‌లు మరియు గాయకుల కోసం స్వింగింగ్ బ్రష్‌లు: దాదాపు గుసగుస.",
 "Escuchar": "వినండి",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "స్పేస్: ప్రారంభం/ఆపు · బాణాలు: ± {0} బీట్/ min · T: ట్యాప్ · వెబ్ ఆడియోతో రూపొందించబడింది, ప్రకటనలు లేవు.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "స్పేస్: ప్రారంభం/ఆపు · బాణాలు: ± {0} బీట్/ min · T: ట్యాప్",
 "Este marcaje es de estudio y no lleva jaleos": "ఇది ప్రాక్టీస్ ప్యాటర్న్ మరియు జాలీయోలు లేవు",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ఈ నమూనాలో జాలియోలు ఉన్నాయి మరియు అవి ఆన్‌లో ఉన్నాయి: అవి అప్పుడప్పుడు వస్తాయి. వాటిని సర్దుబాటు చేయడానికి Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ఈ నమూనాలో జాలియోలు ఉన్నాయి, కానీ అవి ఆఫ్‌లో ఉన్నాయి. వాటిని ఆన్ చేయడానికి Tap",

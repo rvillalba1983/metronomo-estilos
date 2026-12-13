@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Svängande borstar för ballader och sångare: nästan en viskning.",
 "Escuchar": "Lyssna",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Mellanslag: start/stopp · Pilar: ± {0} slag/ min · T: tryck · Tillverkad med webbljud, inga annonser.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Mellanslag: start/stopp · Pilar: ± {0} slag/ min · T: tryck",
 "Este marcaje es de estudio y no lleva jaleos": "Detta är ett övningsmönster och har inga jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Det här mönstret har jaleos och de är på: de kommer in då och då. Tap för att justera dem",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Det här mönstret har jaleos, men de är av. Tap för att aktivera dem",
