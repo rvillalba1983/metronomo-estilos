@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Brashi za swinging kwa balladi na waimbaji: karibu kunong'ona.",
 "Escuchar": "Sikiliza",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Nafasi: anza/simamisha · Mishale: ± {0} mpigo/ min · T: gonga · Imetengenezwa kwa Sauti ya Wavuti, hakuna matangazo.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Nafasi: anza/simamisha · Mishale: ± {0} mpigo/ min · T: gonga",
 "Este marcaje es de estudio y no lleva jaleos": "Huu ni muundo wa mazoezi na hauna jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Mchoro huu una jaleos na zimewashwa: zitaingia mara kwa mara. Tap ili kuzirekebisha",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Mchoro huu una jaleos, lakini wamezimwa. Tap ili kuziwasha",

@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Swingující štětce pro balady a zpěváky: téměř šepot.",
 "Escuchar": "Poslouchat",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Mezerník: start/stop · Šipky: ± {0} úderů/ min · T: klepnutí · Vytvořeno pomocí Web Audio, žádné reklamy.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Mezerník: start/stop · Šipky: ± {0} úderů/ min · T: klepnutí",
 "Este marcaje es de estudio y no lleva jaleos": "Toto je cvičný vzor a nemá žádné jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Tento vzor má jaleos a jsou zapnutá: tu a tam přijdou. Tap je upravte",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Tento vzor má jaleos, ale ty jsou vypnuté. Tap je zapnete",

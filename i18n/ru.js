@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Качающиеся кисти для баллад и певцов: почти шепот.",
 "Escuchar": "Слушать",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Пробел: старт/стоп · Стрелки: ± {0} ударов в min · T: коснуться · Сделано с помощью веб-аудио, без рекламы.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Пробел: старт/стоп · Стрелки: ± {0} ударов в min · T: коснуться",
 "Este marcaje es de estudio y no lleva jaleos": "Это тренировочный образец, в нем нет халео.",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "В этом шаблоне есть халео, и они включены: они будут заходить время от времени. Tap, чтобы настроить их",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "В этом шаблоне есть халео, но они отключены. Tap чтобы включить их",

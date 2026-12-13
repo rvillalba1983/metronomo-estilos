@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Baladlar ve şarkıcılar için sallanan fırçalar: neredeyse bir fısıltı.",
 "Escuchar": "Dinlemek",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Boşluk: başlat/durdur · Oklar: ± {0} vuruş/ min · T: hafifçe vurun · Web Sesi ile yapılmıştır, reklam yoktur.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Boşluk: başlat/durdur · Oklar: ± {0} vuruş/ min · T: hafifçe vurun",
 "Este marcaje es de estudio y no lleva jaleos": "Bu bir alıştırma modelidir ve jaleo içermez",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Bu modelde jaleolar var ve açık: ara sıra gelecekler. Bunları ayarlamak için Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Bu modelde jaleolar var ama kapalılar. Bunları açmak için Tap",

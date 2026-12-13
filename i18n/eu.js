@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Balada eta abeslarientzako eskuila kulunkariak: ia xuxurla bat.",
 "Escuchar": "Entzun",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Zuriunea: hasi/gelditu · Geziak: ± {0} taupada/ min · T: sakatu · Web Audioarekin egina, iragarkirik gabe.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Zuriunea: hasi/gelditu · Geziak: ± {0} taupada/ min · T: sakatu",
 "Este marcaje es de estudio y no lleva jaleos": "Hau praktika eredu bat da eta ez du jaleorik",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Eredu honek jaleoak ditu eta martxan daude: noizean behin sartuko dira. Tap horiek doitzeko",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Eredu honek jaleoak ditu, baina itzalita daude. Tap horiek aktibatzeko",

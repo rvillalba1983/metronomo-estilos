@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Swinging sikat kanggo balada lan penyanyi: meh bisik.",
 "Escuchar": "Rungokno",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spasi: wiwitan/mandheg · Panah: ± {0} ketukan/ min · T: tutul · Digawe nganggo Audio Web, ora ana iklan.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spasi: wiwitan/mandheg · Panah: ± {0} ketukan/ min · T: tutul",
 "Este marcaje es de estudio y no lleva jaleos": "Iki pola laku lan ora duwe jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Pola iki wis jaleos lan lagi ing: padha bakal teka ing saiki banjur. Tap kanggo nyetel",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Pola iki duwe jaleos, nanging padha mati. Tap kanggo nguripake",

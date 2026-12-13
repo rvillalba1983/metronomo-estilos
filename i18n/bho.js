@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "बैलेड आ गायकन खातिर झूलत ब्रश: लगभग फुसफुसाहट।",
 "Escuchar": "सुनीं",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "स्पेस: शुरू/बंद · तीर: ± {0} बीट/ min · टी: टैप · वेब ऑडियो के साथ बनल, कवनो विज्ञापन ना।",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "स्पेस: शुरू/बंद · तीर: ± {0} बीट/ min · टी: टैप",
 "Este marcaje es de estudio y no lleva jaleos": "ई एगो अभ्यास पैटर्न ह आ एकरा में कवनो जलेओ नइखे",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "एह पैटर्न में जलेओ बा आ ऊ लोग चालू बा: ऊ लोग अब-तब भीतर आ जाई. ओह लोग के समायोजित करे खातिर Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "एह पैटर्न में जलेओ बा, बाकिर ऊ बंद बा. इनका के चालू करे खातिर Tap",

@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "ബല്ലാഡുകൾക്കും ഗായകർക്കും വേണ്ടി സ്വിംഗിംഗ് ബ്രഷുകൾ: ഏതാണ്ട് ഒരു വിസ്‌പർ.",
 "Escuchar": "കേൾക്കുക",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "ഇടം: ആരംഭിക്കുക/നിർത്തുക · അമ്പടയാളങ്ങൾ: ± {0} ബീറ്റ്/ min · T: ടാപ്പ് · വെബ് ഓഡിയോ ഉപയോഗിച്ച് നിർമ്മിച്ചത്, പരസ്യങ്ങളില്ല.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "ഇടം: ആരംഭിക്കുക/നിർത്തുക · അമ്പടയാളങ്ങൾ: ± {0} ബീറ്റ്/ min · T: ടാപ്പ്",
 "Este marcaje es de estudio y no lleva jaleos": "ഇതൊരു പ്രാക്ടീസ് പാറ്റേണാണ്, കൂടാതെ ജാലിയോകളൊന്നുമില്ല",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ഈ പാറ്റേണിൽ ജാലിയോകൾ ഉണ്ട്, അവ ഓണാണ്: അവ ഇടയ്ക്കിടെ വരും. അവ ക്രമീകരിക്കാൻ Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ഈ പാറ്റേണിൽ ജാലിയോസ് ഉണ്ട്, പക്ഷേ അവ ഓഫാണ്. അവ ഓണാക്കാൻ Tap",

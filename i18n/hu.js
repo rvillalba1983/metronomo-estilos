@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Lengő ecsetek balladákhoz és énekesekhez: szinte suttogás.",
 "Escuchar": "Hallgat",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Szóköz: start/stop · Nyilak: ± {0} ütés/ min · T: koppintás · Webes hanggal készült, hirdetések nélkül.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Szóköz: start/stop · Nyilak: ± {0} ütés/ min · T: koppintás",
 "Este marcaje es de estudio y no lleva jaleos": "Ez egy gyakorlati minta, és nincs benne jaleo",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Ebben a mintában jaleók vannak, és be vannak kapcsolva: időnként bejönnek. Tap a beállításhoz",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Ebben a mintában jaleók vannak, de ki vannak kapcsolva. Tap a bekapcsoláshoz",

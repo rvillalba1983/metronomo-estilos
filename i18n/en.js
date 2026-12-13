@@ -352,6 +352,7 @@ I18N.add({
 "Escobillas en swing para baladas y voces: casi un susurro.": "Swinging brushes for ballads and singers: almost a whisper.",
 "Escuchar": "Listen",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Space: start/stop · Arrows: ±{0} beat/min · T: tap · Made with Web Audio, no ads.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Space: start/stop · Arrows: ±{0} beat/min · T: tap",
 "Este marcaje es de estudio y no lleva jaleos": "This is a practice pattern and has no jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "This pattern has jaleos and they are on: they'll come in now and then. Tap to adjust them",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "This pattern has jaleos, but they are off. Tap to turn them on",
