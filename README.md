@@ -31,3 +31,7 @@ Mismo código que el metrónomo de canción de autor (scripts clásicos; los obj
 
 - Añadir un estilo: en `js/marcajes.js`, `const miEstilo = E('miEstilo', pulsos, subdivision, [ ...marcajes ])`, añadirlo a `FlamencoMarcajes` y su ficha en `info`. Textos nuevos a los diccionarios `i18n/*.js`.
 - Añadir un instrumento: en `js/sonidos.js`, su síntesis (sin nota fija), `SINTES`, `volumenes` y una línea en `CATALOGO`.
+
+## Código común
+
+El motor y las herramientas comunes viven en el repo [musica-comun](https://github.com/rvillalba1983/musica-comun) y se cargan desde `https://rvillalba1983.github.io/musica-comun/v1/`. Aquí queda solo lo propio de esta web: `js/config.js`, sonidos, marcajes, plantillas, `js/app.js`, diseño (`css/estilo.css`, `img/`) y traducciones (`i18n/`). Para probar en local hay que servir la carpeta que contiene este repo y `musica-comun` a la vez (`python3 -m http.server` desde la carpeta de arriba).
