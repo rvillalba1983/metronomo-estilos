@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "تیمبورین، ټوپونه او په {0} کې ټک وکړئ.",
 "Para": "لپاره",
 "Para bateristas, bandas, cantantes y productores ·": "د ډرمرز، بانډونو، سندرغاړو او تولید کونکو لپاره ·",
+"Para bateristas, bandas, cantantes y productores": "د ډرمرز، بانډونو، سندرغاړو او تولید کونکو لپاره",
 "Para cantar o rapear": "د سندرې ویلو یا ریپ کولو لپاره",
 "Para cantautoras y cantautores de todos los tiempos ·": "د هر وخت د سندرغاړو - سندرغاړو لپاره ·",
 "Para el coro": "د سندرغاړي لپاره",

@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Panderoa, txaloak eta ostikoka {0}.",
 "Para": "Izan ere",
 "Para bateristas, bandas, cantantes y productores ·": "Bateria, talde, abeslari eta ekoizleentzat ·",
+"Para bateristas, bandas, cantantes y productores": "Bateria, talde, abeslari eta ekoizleentzat",
 "Para cantar o rapear": "Kantatzeko edo rap egiteko",
 "Para cantautoras y cantautores de todos los tiempos ·": "Garai guztietako kantautoreentzat ·",
 "Para el coro": "Abesbatzarako",

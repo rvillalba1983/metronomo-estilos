@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamboerijn, klapt en trapt op {0}.",
 "Para": "Voor",
 "Para bateristas, bandas, cantantes y productores ·": "Voor drummers, bands, zangers en producers ·",
+"Para bateristas, bandas, cantantes y productores": "Voor drummers, bands, zangers en producers",
 "Para cantar o rapear": "Voor zingen of rappen",
 "Para cantautoras y cantautores de todos los tiempos ·": "Voor singer-songwriters van alle tijden ·",
 "Para el coro": "Voor het koor",

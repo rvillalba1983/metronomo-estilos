@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambuurini, makofi na teke kwenye {0}.",
 "Para": "Kwa",
 "Para bateristas, bandas, cantantes y productores ·": "Kwa wapiga ngoma, bendi, waimbaji na watayarishaji ·",
+"Para bateristas, bandas, cantantes y productores": "Kwa wapiga ngoma, bendi, waimbaji na watayarishaji",
 "Para cantar o rapear": "Kwa kuimba au kurap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Kwa waimbaji-watunzi wa nyimbo wa nyakati zote ·",
 "Para el coro": "Kwa kwaya",

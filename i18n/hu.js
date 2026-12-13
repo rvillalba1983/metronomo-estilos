@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambura, taps és rúgás: {0}.",
 "Para": "Mert",
 "Para bateristas, bandas, cantantes y productores ·": "Dobosoknak, zenekaroknak, énekeseknek és producereknek ·",
+"Para bateristas, bandas, cantantes y productores": "Dobosoknak, zenekaroknak, énekeseknek és producereknek",
 "Para cantar o rapear": "Éneklésre vagy rappelésre",
 "Para cantautoras y cantautores de todos los tiempos ·": "Minden idők énekes-dalszerzőinek ·",
 "Para el coro": "A kórusnak",

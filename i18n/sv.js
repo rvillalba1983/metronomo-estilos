@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburin, klappar och sparkar på {0}.",
 "Para": "För",
 "Para bateristas, bandas, cantantes y productores ·": "För trummisar, band, sångare och producenter ·",
+"Para bateristas, bandas, cantantes y productores": "För trummisar, band, sångare och producenter",
 "Para cantar o rapear": "För att sjunga eller rappa",
 "Para cantautoras y cantautores de todos los tiempos ·": "För singer-songwriters genom alla tider ·",
 "Para el coro": "För kören",

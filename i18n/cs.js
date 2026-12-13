@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburína, tleskání a kopání na {0}.",
 "Para": "Pro",
 "Para bateristas, bandas, cantantes y productores ·": "Pro bubeníky, kapely, zpěváky a producenty ·",
+"Para bateristas, bandas, cantantes y productores": "Pro bubeníky, kapely, zpěváky a producenty",
 "Para cantar o rapear": "Na zpívání nebo rapování",
 "Para cantautoras y cantautores de todos los tiempos ·": "Pro zpěváky a skladatele všech dob ·",
 "Para el coro": "Pro sbor",

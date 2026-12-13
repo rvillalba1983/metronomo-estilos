@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Rebana, tepuk tangan dan tendang pada {0}.",
 "Para": "Untuk",
 "Para bateristas, bandas, cantantes y productores ·": "Untuk pemain dram, pancaragam, penyanyi dan penerbit ·",
+"Para bateristas, bandas, cantantes y productores": "Untuk pemain dram, pancaragam, penyanyi dan penerbit",
 "Para cantar o rapear": "Untuk nyanyian atau rap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Untuk penyanyi-penulis lagu sepanjang zaman ·",
 "Para el coro": "Untuk koir",

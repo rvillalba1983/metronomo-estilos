@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tef, alkışlar ve {0} a tekme atın.",
 "Para": "İçin",
 "Para bateristas, bandas, cantantes y productores ·": "Davulcular, gruplar, şarkıcılar ve yapımcılar için ·",
+"Para bateristas, bandas, cantantes y productores": "Davulcular, gruplar, şarkıcılar ve yapımcılar için",
 "Para cantar o rapear": "Şarkı söylemek veya rap yapmak için",
 "Para cantautoras y cantautores de todos los tiempos ·": "Tüm zamanların şarkıcı-şarkı yazarları için ·",
 "Para el coro": "Koro için",

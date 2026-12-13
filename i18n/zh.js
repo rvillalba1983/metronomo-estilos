@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "手鼓、拍手并踢{0} 。",
 "Para": "为了",
 "Para bateristas, bandas, cantantes y productores ·": "对于鼓手、乐队、歌手和制作人 ·",
+"Para bateristas, bandas, cantantes y productores": "对于鼓手、乐队、歌手和制作人",
 "Para cantar o rapear": "用于唱歌或说唱",
 "Para cantautoras y cantautores de todos los tiempos ·": "献给历代歌手兼作曲家 ·",
 "Para el coro": "对于合唱团",

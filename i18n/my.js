@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "ပတ်သာ၊ လက်ခုပ်တီးပြီး {0} တွင် ကန်ပါ။",
 "Para": "အဘို့",
 "Para bateristas, bandas, cantantes y productores ·": "ဒရမ်တီးသူများ၊ တီးဝိုင်းများ၊ အဆိုတော်များနှင့် ထုတ်လုပ်သူများအတွက် ·",
+"Para bateristas, bandas, cantantes y productores": "ဒရမ်တီးသူများ၊ တီးဝိုင်းများ၊ အဆိုတော်များနှင့် ထုတ်လုပ်သူများအတွက်",
 "Para cantar o rapear": "သီချင်းဆိုခြင်း သို့မဟုတ် ရက်ပ်ခြင်းအတွက်",
 "Para cantautoras y cantautores de todos los tiempos ·": "အချိန်တိုင်း အဆိုတော် တေးရေးဆရာများအတွက် ·",
 "Para el coro": "choir အတွက်",

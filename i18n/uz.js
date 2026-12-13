@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "{0} daf, qarsak chalish va tepish.",
 "Para": "Uchun",
 "Para bateristas, bandas, cantantes y productores ·": "Barabanlar, guruhlar, qo'shiqchilar va prodyuserlar uchun ·",
+"Para bateristas, bandas, cantantes y productores": "Barabanlar, guruhlar, qo'shiqchilar va prodyuserlar uchun",
 "Para cantar o rapear": "Qo'shiq aytish yoki rap uchun",
 "Para cantautoras y cantautores de todos los tiempos ·": "Barcha davrlarning qo'shiqchi-qo'shiqchilari uchun ·",
 "Para el coro": "Xor uchun",

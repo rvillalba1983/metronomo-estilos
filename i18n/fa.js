@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "تنبور، کف زدن و لگد زدن روی {0}.",
 "Para": "برای",
 "Para bateristas, bandas, cantantes y productores ·": "برای درامرها، گروه ها، خواننده ها و تهیه کنندگان ·",
+"Para bateristas, bandas, cantantes y productores": "برای درامرها، گروه ها، خواننده ها و تهیه کنندگان",
 "Para cantar o rapear": "برای خوانندگی یا رپ",
 "Para cantautoras y cantautores de todos los tiempos ·": "برای خواننده و ترانه سرای تمام دوران ·",
 "Para el coro": "برای گروه کر",

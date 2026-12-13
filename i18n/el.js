@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Ντέφι, παλαμάκια και κλωτσιές στο {0}.",
 "Para": "Για",
 "Para bateristas, bandas, cantantes y productores ·": "Για ντράμερ, μπάντες, τραγουδιστές και παραγωγούς ·",
+"Para bateristas, bandas, cantantes y productores": "Για ντράμερ, μπάντες, τραγουδιστές και παραγωγούς",
 "Para cantar o rapear": "Για τραγούδι ή ραπ",
 "Para cantautoras y cantautores de todos los tiempos ·": "Για τραγουδιστές-τραγουδοποιούς όλων των εποχών ·",
 "Para el coro": "Για τη χορωδία",

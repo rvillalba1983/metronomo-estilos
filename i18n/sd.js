@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "ٽمبر، تاڙيون وڄيون ۽ لات مار {0} تي.",
 "Para": "لاءِ",
 "Para bateristas, bandas, cantantes y productores ·": "ڊرمرز، بينڊ، ڳائڻي ۽ پروڊيوسر لاء ·",
+"Para bateristas, bandas, cantantes y productores": "ڊرمرز، بينڊ، ڳائڻي ۽ پروڊيوسر لاء",
 "Para cantar o rapear": "ڳائڻ يا ڳائڻ لاءِ",
 "Para cantautoras y cantautores de todos los tiempos ·": "هر وقت جي ڳائڻ وارن لاءِ ·",
 "Para el coro": "ڳائڻي لاءِ",

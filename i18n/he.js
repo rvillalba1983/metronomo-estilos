@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "טמבורין, מוחא כפיים ובועט על {0}.",
 "Para": "עֲבוּר",
 "Para bateristas, bandas, cantantes y productores ·": "למתופפים, להקות, זמרים ומפיקים ·",
+"Para bateristas, bandas, cantantes y productores": "למתופפים, להקות, זמרים ומפיקים",
 "Para cantar o rapear": "לשירה או לראפ",
 "Para cantautoras y cantautores de todos los tiempos ·": "לזמרים-יוצרים מכל הזמנים ·",
 "Para el coro": "בשביל המקהלה",

@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, pàtẹ́wọ́ àti tapá lórí {0}.",
 "Para": "Fun",
 "Para bateristas, bandas, cantantes y productores ·": "Fun awọn onilu, awọn ẹgbẹ, awọn akọrin ati awọn aṣelọpọ ·",
+"Para bateristas, bandas, cantantes y productores": "Fun awọn onilu, awọn ẹgbẹ, awọn akọrin ati awọn aṣelọpọ",
 "Para cantar o rapear": "Fun orin tabi rapping",
 "Para cantautoras y cantautores de todos los tiempos ·": "Fun awọn akọrin-akọrin ti gbogbo igba ·",
 "Para el coro": "Fun akorin",

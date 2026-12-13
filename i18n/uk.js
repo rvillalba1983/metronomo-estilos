@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Бубен, хлопки та удар на {0}.",
 "Para": "Для",
 "Para bateristas, bandas, cantantes y productores ·": "Для барабанщиків, груп, співаків і продюсерів ·",
+"Para bateristas, bandas, cantantes y productores": "Для барабанщиків, груп, співаків і продюсерів",
 "Para cantar o rapear": "Для співу чи репу",
 "Para cantautoras y cantautores de todos los tiempos ·": "Для авторів-виконавців усіх часів ·",
 "Para el coro": "Для хору",

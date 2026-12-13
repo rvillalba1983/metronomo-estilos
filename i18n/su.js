@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Rebana, keprok jeung najong kana {0}.",
 "Para": "Pikeun",
 "Para bateristas, bandas, cantantes y productores ·": "Pikeun drummer, band, penyanyi jeung produser ·",
+"Para bateristas, bandas, cantantes y productores": "Pikeun drummer, band, penyanyi jeung produser",
 "Para cantar o rapear": "Pikeun nyanyi atanapi rap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Pikeun panyanyi-penulis lagu sepanjang waktos ·",
 "Para el coro": "Pikeun paduan suara",

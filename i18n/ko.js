@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "탬버린, 박수 및 발차기 {0}.",
 "Para": "을 위한",
 "Para bateristas, bandas, cantantes y productores ·": "드러머, 밴드, 가수 및 프로듀서를 위한 ·",
+"Para bateristas, bandas, cantantes y productores": "드러머, 밴드, 가수 및 프로듀서를 위한",
 "Para cantar o rapear": "노래할 때나 랩할 때",
 "Para cantautoras y cantautores de todos los tiempos ·": "모든 시대의 싱어송라이터들을 위해 ·",
 "Para el coro": "합창단을 위해",

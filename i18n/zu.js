@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Igubhu, ukushaya izandla nokukhahlela ku- {0}.",
 "Para": "Ngoba",
 "Para bateristas, bandas, cantantes y productores ·": "Okwabashayi besigubhu, amabhendi, abaculi nabakhiqizi ·",
+"Para bateristas, bandas, cantantes y productores": "Okwabashayi besigubhu, amabhendi, abaculi nabakhiqizi",
 "Para cantar o rapear": "Okocula noma ukurepha",
 "Para cantautoras y cantautores de todos los tiempos ·": "Okwababhali bezingoma zabaculi bezikhathi zonke ·",
 "Para el coro": "Okwekhwaya",

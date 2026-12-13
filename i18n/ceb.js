@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburin, palakpak ug sipa sa {0}.",
 "Para": "Kay",
 "Para bateristas, bandas, cantantes y productores ·": "Para sa mga tambol, banda, mag-aawit ug prodyuser ·",
+"Para bateristas, bandas, cantantes y productores": "Para sa mga tambol, banda, mag-aawit ug prodyuser",
 "Para cantar o rapear": "Para sa pagkanta o pag-rap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Para sa singer-songwriters sa tanang panahon ·",
 "Para el coro": "Para sa koro",
