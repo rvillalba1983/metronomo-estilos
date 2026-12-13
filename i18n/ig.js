@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, kụọ aka na igba na {0}.",
 "Para": "Maka",
 "Para bateristas, bandas, cantantes y productores ·": "Maka ndị na-akụ nkụ, ndị egwu, ndị na-abụ abụ na ndị na-emepụta ihe ·",
+"Para bateristas, bandas, cantantes y productores": "Maka ndị na-akụ nkụ, ndị egwu, ndị na-abụ abụ na ndị na-emepụta ihe",
 "Para cantar o rapear": "Maka ịgụ egwu ma ọ bụ rapping",
 "Para cantautoras y cantautores de todos los tiempos ·": "Maka ndị na-agụ abụ mgbe niile ·",
 "Para el coro": "Maka ndị ukwe",

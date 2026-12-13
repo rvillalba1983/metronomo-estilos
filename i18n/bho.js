@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "डफ, ताली बजावल आ {0} पर लात मारल।",
 "Para": "खातिर",
 "Para bateristas, bandas, cantantes y productores ·": "ढोलक बजावे वाला, बैंड, गायक आ निर्माता लोग खातिर ·",
+"Para bateristas, bandas, cantantes y productores": "ढोलक बजावे वाला, बैंड, गायक आ निर्माता लोग खातिर",
 "Para cantar o rapear": "गावे भा रैपिंग खातिर",
 "Para cantautoras y cantautores de todos los tiempos ·": "हर समय के गायक-गीतकार लोग खातिर ·",
 "Para el coro": "गाना बजावे वाला दल खातिर",

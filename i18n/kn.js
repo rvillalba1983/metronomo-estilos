@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "ತಂಬೂರಿ, ಚಪ್ಪಾಳೆ ಮತ್ತು {0} ಮೇಲೆ ಒದೆಯಿರಿ.",
 "Para": "ಫಾರ್",
 "Para bateristas, bandas, cantantes y productores ·": "ಡ್ರಮ್ಮರ್‌ಗಳು, ಬ್ಯಾಂಡ್‌ಗಳು, ಗಾಯಕರು ಮತ್ತು ನಿರ್ಮಾಪಕರಿಗೆ ·",
+"Para bateristas, bandas, cantantes y productores": "ಡ್ರಮ್ಮರ್‌ಗಳು, ಬ್ಯಾಂಡ್‌ಗಳು, ಗಾಯಕರು ಮತ್ತು ನಿರ್ಮಾಪಕರಿಗೆ",
 "Para cantar o rapear": "ಹಾಡಲು ಅಥವಾ ರಾಪಿಂಗ್ ಮಾಡಲು",
 "Para cantautoras y cantautores de todos los tiempos ·": "ಸಾರ್ವಕಾಲಿಕ ಗಾಯಕ-ಗೀತರಚನೆಕಾರರಿಗೆ ·",
 "Para el coro": "ಗಾಯಕರಿಗಾಗಿ",

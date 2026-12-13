@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Rebana, keplok lan nyepak {0}.",
 "Para": "Kanggo",
 "Para bateristas, bandas, cantantes y productores ·": "Kanggo drummer, band, penyanyi lan produser ·",
+"Para bateristas, bandas, cantantes y productores": "Kanggo drummer, band, penyanyi lan produser",
 "Para cantar o rapear": "Kanggo nyanyi utawa rap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Kanggo penyanyi-penulis lagu ing kabeh wektu ·",
 "Para el coro": "Kanggo koor",

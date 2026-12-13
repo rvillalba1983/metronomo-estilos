@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "แทมบูรีน ตบมือและเตะใส่ {0}",
 "Para": "สำหรับ",
 "Para bateristas, bandas, cantantes y productores ·": "สำหรับมือกลอง วงดนตรี นักร้อง และโปรดิวเซอร์ ·",
+"Para bateristas, bandas, cantantes y productores": "สำหรับมือกลอง วงดนตรี นักร้อง และโปรดิวเซอร์",
 "Para cantar o rapear": "สำหรับการร้องเพลงหรือแร็พ",
 "Para cantautoras y cantautores de todos los tiempos ·": "สำหรับนักร้องนักแต่งเพลงตลอดกาล ·",
 "Para el coro": "สำหรับคณะนักร้องประสานเสียง",

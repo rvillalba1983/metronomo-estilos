@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "タンバリン、拍手、キックで{0}を鳴らします。",
 "Para": "のために",
 "Para bateristas, bandas, cantantes y productores ·": "ドラマー、バンド、シンガー、プロデューサー向け ·",
+"Para bateristas, bandas, cantantes y productores": "ドラマー、バンド、シンガー、プロデューサー向け",
 "Para cantar o rapear": "歌ったりラップしたりするのに",
 "Para cantautoras y cantautores de todos los tiempos ·": "あらゆる時代のシンガーソングライターのために ·",
 "Para el coro": "合唱団のために",

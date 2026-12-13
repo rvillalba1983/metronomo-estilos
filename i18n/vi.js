@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, vỗ tay và đá vào {0}.",
 "Para": "Vì",
 "Para bateristas, bandas, cantantes y productores ·": "Dành cho tay trống, ban nhạc, ca sĩ và nhà sản xuất ·",
+"Para bateristas, bandas, cantantes y productores": "Dành cho tay trống, ban nhạc, ca sĩ và nhà sản xuất",
 "Para cantar o rapear": "Để hát hoặc rap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Dành cho ca sĩ-nhạc sĩ của mọi thời đại ·",
 "Para el coro": "Đối với dàn hợp xướng",

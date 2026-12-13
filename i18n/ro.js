@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburină, aplaudă și lovește pe {0}.",
 "Para": "Pentru",
 "Para bateristas, bandas, cantantes y productores ·": "Pentru toboșari, trupe, cântăreți și producători ·",
+"Para bateristas, bandas, cantantes y productores": "Pentru toboșari, trupe, cântăreți și producători",
 "Para cantar o rapear": "Pentru cantat sau rap",
 "Para cantautoras y cantautores de todos los tiempos ·": "Pentru compozitorii din toate timpurile ·",
 "Para el coro": "Pentru cor",

@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, tafa da shura akan {0}.",
 "Para": "Domin",
 "Para bateristas, bandas, cantantes y productores ·": "Ga masu ganga, makada, mawaƙa da furodusa ·",
+"Para bateristas, bandas, cantantes y productores": "Ga masu ganga, makada, mawaƙa da furodusa",
 "Para cantar o rapear": "Don waƙa ko rapping",
 "Para cantautoras y cantautores de todos los tiempos ·": "Ga mawaƙa-mawaƙa na kowane lokaci ·",
 "Para el coro": "Domin kungiyar mawaka",

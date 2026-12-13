@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburiini, taputus ja potku {0}.",
 "Para": "Varten",
 "Para bateristas, bandas, cantantes y productores ·": "Rumppailijoille, bändeille, laulajille ja tuottajille ·",
+"Para bateristas, bandas, cantantes y productores": "Rumppailijoille, bändeille, laulajille ja tuottajille",
 "Para cantar o rapear": "Laulamiseen tai räppiin",
 "Para cantautoras y cantautores de todos los tiempos ·": "Kaikkien aikojen laulaja-lauluntekijöille ·",
 "Para el coro": "Kuoroa varten",

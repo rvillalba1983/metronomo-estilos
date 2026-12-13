@@ -534,6 +534,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburello, batte le mani e calcia su {0}.",
 "Para": "Per",
 "Para bateristas, bandas, cantantes y productores ·": "Per batteristi, gruppi musicali, cantanti e produttori ·",
+"Para bateristas, bandas, cantantes y productores": "Per batteristi, gruppi musicali, cantanti e produttori",
 "Para cantar o rapear": "Per cantare o rappare",
 "Para cantautoras y cantautores de todos los tiempos ·": "Per cantautori di tutti i tempi ·",
 "Para el coro": "Per il coro",
