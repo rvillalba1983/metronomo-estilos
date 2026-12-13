@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="hazM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3D9A" stop-opacity="0"/><stop offset="1" stop-color="#FF3D9A" stop-opacity=".28"/></linearGradient>
+    <linearGradient id="hazA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A66E0" stop-opacity="0"/><stop offset="1" stop-color="#4A66E0" stop-opacity=".3"/></linearGradient>
+    <linearGradient id="hazY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD23F" stop-opacity="0"/><stop offset="1" stop-color="#FFD23F" stop-opacity=".22"/></linearGradient>
+    <linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1A24"/><stop offset="1" stop-color="#0B0B10"/></linearGradient>
+    <radialGradient id="charco" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF3D9A" stop-opacity=".45"/><stop offset="1" stop-color="#FF3D9A" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- haces de luz -->
+  <path d="M250 0 L150 200 L420 200 Z" fill="url(#hazA)"/>
+  <path d="M600 0 L470 200 L760 200 Z" fill="url(#hazM)"/>
+  <path d="M950 0 L800 200 L1060 200 Z" fill="url(#hazY)"/>
+  <!-- ecualizador al fondo -->
+  <g fill="#2340C7" opacity=".55">
+    <rect x="40" y="120" width="14" height="80" rx="3"/><rect x="62" y="90" width="14" height="110" rx="3"/><rect x="84" y="140" width="14" height="60" rx="3"/>
+    <rect x="106" y="105" width="14" height="95" rx="3"/><rect x="128" y="150" width="14" height="50" rx="3"/>
+    <rect x="1058" y="130" width="14" height="70" rx="3"/><rect x="1080" y="95" width="14" height="105" rx="3"/><rect x="1102" y="145" width="14" height="55" rx="3"/>
+    <rect x="1124" y="112" width="14" height="88" rx="3"/><rect x="1146" y="160" width="14" height="40" rx="3"/>
+  </g>
+  <g fill="#D81B60" opacity=".75">
+    <rect x="62" y="80" width="14" height="5" rx="2"/><rect x="106" y="95" width="14" height="5" rx="2"/><rect x="1080" y="85" width="14" height="5" rx="2"/><rect x="1124" y="102" width="14" height="5" rx="2"/>
+  </g>
+  <!-- altavoces -->
+  <g>
+    <rect x="200" y="112" width="74" height="92" rx="6" fill="#16161B" stroke="#2B2B33" stroke-width="2"/>
+    <circle cx="237" cy="138" r="13" fill="#0B0B10" stroke="#34343B" stroke-width="3"/><circle cx="237" cy="178" r="20" fill="#0B0B10" stroke="#34343B" stroke-width="4"/><circle cx="237" cy="178" r="6" fill="#2B2B33"/>
+    <rect x="926" y="112" width="74" height="92" rx="6" fill="#16161B" stroke="#2B2B33" stroke-width="2"/>
+    <circle cx="963" cy="138" r="13" fill="#0B0B10" stroke="#34343B" stroke-width="3"/><circle cx="963" cy="178" r="20" fill="#0B0B10" stroke="#34343B" stroke-width="4"/><circle cx="963" cy="178" r="6" fill="#2B2B33"/>
+  </g>
+  <!-- suelo del escenario -->
+  <rect x="0" y="200" width="1200" height="40" fill="url(#suelo)"/>
+  <ellipse cx="610" cy="206" rx="230" ry="18" fill="url(#charco)"/>
+  <!-- batería -->
+  <g stroke="#9A9AA6" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M478 200 L490 120"/><path d="M462 200 L478 150 L494 200"/>
+    <path d="M748 200 L736 96"/><path d="M730 200 L742 160 L756 200"/>
+    <path d="M540 200 L548 162"/><path d="M680 200 L672 150"/>
+  </g>
+  <ellipse cx="490" cy="118" rx="34" ry="6" fill="#FFD23F" opacity=".9"/><ellipse cx="490" cy="112" rx="34" ry="6" fill="#E0A800" opacity=".9"/>
+  <ellipse cx="736" cy="94" rx="48" ry="7" fill="#FFD23F" opacity=".85"/>
+  <rect x="520" y="146" width="56" height="22" rx="5" fill="#2340C7"/><ellipse cx="548" cy="146" rx="28" ry="5" fill="#D8D8E2"/>
+  <rect x="566" y="110" width="44" height="30" rx="6" fill="#D81B60"/><ellipse cx="588" cy="110" rx="22" ry="5" fill="#F3F2EE"/>
+  <rect x="616" y="106" width="48" height="34" rx="6" fill="#D81B60"/><ellipse cx="640" cy="106" rx="24" ry="5" fill="#F3F2EE"/>
+  <rect x="652" y="150" width="62" height="46" rx="7" fill="#D81B60"/><ellipse cx="683" cy="150" rx="31" ry="6" fill="#F3F2EE"/>
+  <circle cx="610" cy="168" r="40" fill="#111114" stroke="#D81B60" stroke-width="6"/>
+  <circle cx="610" cy="168" r="30" fill="#16161B" stroke="#2B2B33" stroke-width="2"/>
+  <text x="610" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#FFD23F">♪</text>
+  <!-- vinilo apoyado -->
+  <g transform="translate(330 150)">
+    <circle r="46" fill="#111114" stroke="#2B2B33" stroke-width="2"/><circle r="36" fill="none" stroke="#2B2B33"/><circle r="26" fill="none" stroke="#2B2B33"/>
+    <circle r="14" fill="#FFD23F"/><circle r="3" fill="#111114"/>
+  </g>
+  <!-- casete -->
+  <g transform="translate(828 168)">
+    <rect x="-40" y="-26" width="80" height="52" rx="6" fill="#2340C7"/><rect x="-30" y="-16" width="60" height="22" rx="3" fill="#F3F2EE"/>
+    <circle cx="-14" cy="-5" r="6" fill="#111114"/><circle cx="14" cy="-5" r="6" fill="#111114"/><rect x="-22" y="12" width="44" height="8" rx="2" fill="#16161B"/>
+  </g>
+</svg>
