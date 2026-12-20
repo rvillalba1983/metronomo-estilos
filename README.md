@@ -23,7 +23,7 @@ Cada estilo trae entre 4 y 6 marcajes propios (para estudiar, para cantar encima
 
 ## Supabase
 
-Comparte proyecto con las otras tres webs (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva `web = 'estilos'`. Hay que ejecutar una vez `supabase/estilos.sql` (añade 'estilos' a las webs permitidas) y añadir `https://rvillalba1983.github.io/metronomo-estilos/**` a las Redirect URLs. Mientras tanto la web guarda todo en el navegador.
+Comparte proyecto con las otras tres webs (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva `web = 'estilos'`. `estilos.sql` (añade 'estilos' a las webs permitidas) y la Redirect URL `https://rvillalba1983.github.io/metronomo-estilos/**` ya están hechos (13-dic). Todo el SQL está en [musica-comun/supabase/](https://github.com/rvillalba1983/musica-comun/blob/main/supabase/README.md) y la configuración en [docs/CONFIGURACION.md](docs/CONFIGURACION.md).
 
 ## Estructura
 
