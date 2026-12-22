@@ -552,5 +552,28 @@
   function crearJaleador() { const f = () => null; f.reiniciar = () => {}; return f; }
   Object.defineProperty(FlamencoMarcajes, 'crearJaleador', { enumerable: false, value: crearJaleador });
 
+  // ---------- Marcajes complejos (22-dic, pedido de Lito): 4 más en cada estilo que tenía 4 o menos ----------
+  // Aquí solo van los golpes; nombres, descripciones y traducciones están en musica-comun/v1/metronomo/complejos.js.
+  if (global.MusicaComplejos) global.MusicaComplejos.poner(FlamencoMarcajes, {
+    kpop: [
+      ['relleno',   { bombo: 'X..x ..x. ..x. ....', caja: '.o.. X..o .o.o X..o', charles: 'xoxo xoxo xoxo xoxx' }],
+      ['cambiados', { charles: 'X..x ..x. .x.. x.x.', bombo808: 'X... .... ..x. ....', clap: '.... X... .... X...' }],
+      ['completo',  { bombo: 'X..x ..x. X.x. ....', caja: '.... X... .... X...', clap: '.... x... .... x..x', charles: 'xoxo xoxo xoxo xo.o', charlesAbierto: '.... .... .... ..x.', shaker: '..o. ..o. ..o. ..o.' }],
+      ['redoble',   { bombo: 'X..x ..x. X... ....', caja: '.... X... ..xx Xxxx', charles: 'x.x. x.x. x... ....', crash: 'X... .... .... ....' }],
+    ],
+    punk: [
+      ['cruzado',   { bombo: 'X. X. X. X.', caja: '.x .x .x .X' }],
+      ['cambiados', { crash: 'X. .x .. X.', bombo: 'X. .x .. X.', caja: '.. x. .x ..' }],
+      ['remate',    { caja: '.. X. X. ..', bombo: 'X. .x X. ..', crash: 'x. x. X. ..' }],
+      ['redoble',   { bombo: 'X. .x X. ..', caja: '.. X. .. XX', tomAgudo: '.. .. .x x.', tomGrave: '.. .. .. .x' }],
+    ],
+    dnb: [
+      ['relleno',   { bombo: 'X... .... ..X. ....', caja: '..o. X..o .o.. X.oo', charles: 'x.o. x.o. x.o. x.o.' }],
+      ['cambiados', { ride: 'X..x ..x. .x.. x.x.', bombo: 'X... .... ..X. ....', caja: '.... X... .... X...' }],
+      ['completo',  { bombo: 'X.x. .... ..X. ....', caja: '.... X..o .o.. X..o', charles: 'x.x. x.x. x.x. x...', charlesAbierto: '.... .... .... ..x.', shaker: 'oxox oxox oxox oxox' }],
+      ['redoble',   { bombo: 'X... .... ..X. ....', caja: '.... X..o .o.x Xxxx', charles: 'x.x. x.x. x.x. ....' }],
+    ],
+  });
+
   global.FlamencoMarcajes = FlamencoMarcajes;
 })(typeof window !== 'undefined' ? window : globalThis);
