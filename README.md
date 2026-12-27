@@ -13,13 +13,14 @@ Elegidos por escucha mundial (géneros con más reproducciones en plataformas de
 - **Más estilos:** afrobeats (con amapiano), K-pop, funk, disco, reggae, metal, punk y drum and bass.
 - **Clásicos:** jazz (swing), blues (shuffle y rock and roll), soul y Motown, y gospel (12/8).
 
-Cada estilo trae entre 4 y 6 marcajes propios (para estudiar, para cantar encima y con banda) y además «Clic: solo el pulso», «Solo cajón», «Solo palmas» y «Compás en silencio» (para secuencias): 179 marcajes en total.
+Cada estilo trae entre 4 y 6 marcajes propios (para estudiar, para cantar encima y con banda) y además «Clic: solo el pulso», «Solo cajón», «Solo palmas» y «Compás en silencio» (para secuencias). Los que tenían pocos llevan además cuatro complejos: 191 marcajes en total.
 
 ## Qué hace
 
 - **Tempo en bpm estándar** (negra; el gospel en negra con puntillo). En trap se cuenta rápido pero la caja cae en el 3.
 - **Instrumentos (solo percusión, sin notas):** bombo, caja, aro, charles cerrado, abierto y de pie, ride, crash, tom agudo y grave, escobillas, bombo 808, clap, palmas, chasquidos, shaker, pandereta, cencerro, cajón y guitarra apagada. Cada uno se puede cambiar por una grabación propia.
 - **Vista en círculo** (de serie) o en fila, **contar en voz alta** en el idioma de la web, **62 idiomas**, **tus marcajes**, **secuencias por minutos** con plantillas, modo visual, cuenta de entrada, retraso para Bluetooth y control desde la pantalla bloqueada.
+- **Común a los cuatro metrónomos:** vista en círculo, en fila o en escenario (con los palitos), silencios al azar, «Revisa tu compás» con el micrófono, grabar en audio o en vídeo, descargar el ritmo en un archivo, reloj MIDI, compartir por enlace o QR, «Mi práctica», rutinas, cuaderno de alumnos y copia de seguridad. 62 idiomas.
 
 ## Supabase
 
